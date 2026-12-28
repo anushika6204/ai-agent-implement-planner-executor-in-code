@@ -1,0 +1,21 @@
+{
+  "correlation_id": "demo-001",
+  "plan_id": "three-step-demo",
+  "revision": 1,
+  "owner": "learner",
+  "scope": "synthetic-demo",
+  "steps": [
+    {
+      "name": "load",
+      "arguments": {}
+    },
+    {
+      "name": "summarize",
+      "arguments": {}
+    },
+    {
+      "name": "validate",
+      "arguments": {}
+    }
+  ]
+}

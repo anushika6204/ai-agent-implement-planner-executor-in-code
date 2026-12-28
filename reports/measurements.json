@@ -1,0 +1,12 @@
+{
+  "source": "deterministic test run; see traces/demo-complete.json",
+  "tool_calls": 3,
+  "cost_units": 3,
+  "configured_cost_cap": 3,
+  "step_count": 3,
+  "configured_step_cap": 3,
+  "retries": 0,
+  "revisions": 1,
+  "latency_ms": "measured at runtime in trace",
+  "privacy": "synthetic fixture only"
+}

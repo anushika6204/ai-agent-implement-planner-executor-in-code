@@ -1,0 +1,46 @@
+{
+  "correlation_id": "demo-001",
+  "plan_id": "three-step-demo",
+  "status": "complete",
+  "reason": null,
+  "metrics": {
+    "tool_calls": 3,
+    "cost_units": 3,
+    "elapsed_ms": 0.056
+  },
+  "checkpoints": [
+    {
+      "index": 0,
+      "step": "load",
+      "status": "complete",
+      "result": {
+        "status": "success",
+        "artifact": "synthetic_rows_loaded"
+      },
+      "evidence_id": "demo-001-e1",
+      "provenance": "deterministic_adapter"
+    },
+    {
+      "index": 1,
+      "step": "summarize",
+      "status": "complete",
+      "result": {
+        "status": "success",
+        "artifact": "synthetic_summary_created"
+      },
+      "evidence_id": "demo-001-e2",
+      "provenance": "deterministic_adapter"
+    },
+    {
+      "index": 2,
+      "step": "validate",
+      "status": "complete",
+      "result": {
+        "status": "success",
+        "artifact": "summary_schema_valid"
+      },
+      "evidence_id": "demo-001-e3",
+      "provenance": "deterministic_adapter"
+    }
+  ]
+}

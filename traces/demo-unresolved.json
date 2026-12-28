@@ -1,0 +1,34 @@
+{
+  "correlation_id": "demo-001",
+  "plan_id": "three-step-demo",
+  "status": "unresolved",
+  "reason": "retain evidence and request a new validated plan",
+  "metrics": {
+    "tool_calls": 2,
+    "cost_units": 2,
+    "elapsed_ms": 0.071
+  },
+  "checkpoints": [
+    {
+      "index": 0,
+      "step": "load",
+      "status": "complete",
+      "result": {
+        "status": "success",
+        "artifact": "synthetic_rows_loaded"
+      },
+      "evidence_id": "demo-001-e1",
+      "provenance": "deterministic_adapter"
+    },
+    {
+      "index": 1,
+      "step": "summarize",
+      "status": "unresolved",
+      "result": {
+        "detail": "fixture could not establish the expected fact"
+      },
+      "evidence_id": "demo-001-e2",
+      "provenance": "deterministic_adapter"
+    }
+  ]
+}

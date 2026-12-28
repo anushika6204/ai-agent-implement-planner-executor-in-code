@@ -1,0 +1,14 @@
+{
+  "roles": [
+    "analyst"
+  ],
+  "scope": "synthetic-demo",
+  "max_turns": 1,
+  "max_steps": 3,
+  "max_retries": 0,
+  "max_revisions": 1,
+  "max_tool_calls": 3,
+  "max_output_chars": 2000,
+  "timeout_seconds": 2,
+  "max_cost_units": 3
+}

@@ -1,0 +1,3 @@
+from .contract import Status
+def recovery_action(status: Status) -> str:
+    return {Status.BLOCKED: "deny; correct role or scope before a new run", Status.FAILED: "stop; inspect the failed checkpoint and operator-approved fixture", Status.PARTIAL: "preserve completed checkpoints; request operator review", Status.UNRESOLVED: "retain evidence and request a new validated plan", Status.TIMED_OUT: "stop calls; retry only as a new explicitly authorized run", Status.REPLAN_REQUIRED: "return to planner; require a new proposal and validation", Status.COMPLETE: "no recovery required"}.get(status, "reject proposal and correct it")

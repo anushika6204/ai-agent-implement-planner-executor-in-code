@@ -1,4 +1,4 @@
-# Planner–Executor in Code: hands-on assessment
+# Planner–Executor in Code
 
 A small, deterministic Python 3.11+ implementation of a planner–executor contract. It uses synthetic fixtures only and does not call live providers or external services.
 

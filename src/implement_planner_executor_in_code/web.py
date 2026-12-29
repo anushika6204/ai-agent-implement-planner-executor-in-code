@@ -37,7 +37,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
         elif path == "/":
-            body = b"""<!doctype html>
+            body = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Planner-Executor Demo</title><style>
 body{font:16px system-ui;max-width:760px;margin:48px auto;padding:0 20px;color:#20242b}
@@ -47,7 +47,7 @@ pre{white-space:pre-wrap;background:#f3f5f8;padding:16px;border-radius:8px;overf
 <p>Run the deterministic assessment fixture. No external providers or personal data are used.</p>
 <button id="run">Run demo</button><pre id="result">Ready.</pre>
 <script>document.getElementById('run').onclick=async()=>{const out=document.getElementById('result');out.textContent='Running…';try{const r=await fetch('/run',{method:'POST'});const data=await r.json();out.textContent=JSON.stringify(data,null,2)}catch(e){out.textContent=String(e)}}</script>
-</body></html>"""
+</body></html>""".encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
         else:
